@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f6f7fa;
+}
+
+/* start sidebar */
+.sidebar {
+    background-color: #280008;
+    min-height: 100vh;
+}
+
+.sidebar img{
+    width: 120px;
+    height: 50px;
+    margin-top: 20px;
+}
+
+.sidebar p:nth-of-type(1){
+    color: #fff;
+    font-size: 13px;
+    margin-top: 20px;
+    display: flex;         
+    align-items: center;               
+    width: 85%;
+    color: #fff;
+    background-color: #40102a;
+    padding: 15px 16px;   
+    border-radius: 8px; 
+    margin-left: 18px;
+}
+
+.sidebar p:nth-of-type(2){
+    color: #fff;
+    font-size: 12px;
+    margin-left: 50px;
+}
+
+.sidebar-menu li{
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.sidebar-menu a {
+    display: flex;         
+    align-items: center;
+    gap: 12px;                
+    width: 85%;
+    padding: 15px 16px;   
+    border-radius: 8px;         
+    white-space: nowrap;     
+    color: #b9c4c9;
+    text-decoration: none;
+    font-size: 15px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.sidebar-menu a:hover {
+    background-color: #40102a; 
+    color: #fff;
+}
+
+.sidebar-menu a i{
+    width: 20px;              
+    text-align: center;
+}
+
+
+.sidebar-menu a.active {
+    background-color: #b89b4f;
+    color: #40102a;
+}
+
+.logout{
+    display: flex;         
+    align-items: center;
+    gap: 12px;                
+    width: 100%;
+    padding-right: 16px;
+    padding-left: 16px;
+    padding-top: 150px;
+    padding-bottom: 85px;
+    color: #b9c4c9;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease, color 0.3s ease;
+}
+
+.logout:hover {
+    color: #fff;
+}
+
+.logout i{
+    width: 20px;              
+    text-align: center;
+}
+
+.logout:hover{
+    color: #fff;
+}
+
+.sidebar a.logout,
+.sidebar a.logout:hover {
+    text-decoration: none;
+}
+
+/* end sidebar */
+
+
+/* start nav section */
+
+.nav-section{
+    background-color: #fff;
+    padding: 20px 32px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.administration{
+    font-size: 13px;
+}
+
+#userEmail{
+    font-size: 14px;
+}
+#userRole{
+    font-size: 12px;
+}
+
+/* end nav section */
+
+/* start roles section */
+
+.roles-section-container{
+    flex-grow: 1;
+    padding: 32px;
+}
+
+.roles-card {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 30px 20px;
+    border: 1px solid #e2e8f0;
+}
+
+.operation {
+    font-size: 13px;
+    color: #b89b4f;
+}
+
+.operation-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #40102a;
+}
+
+/* end roles section */
+
+/* start permission section */
+
+.permission-section{
+    background-color: #fff;
+    padding: 20px 32px; 
+    border-radius: 12px;    
+    border: 1px solid #e2e8f0;
+}
+
+.permission-info{
+    font-size: 13px;
+}
+
+/* end permission section */
+

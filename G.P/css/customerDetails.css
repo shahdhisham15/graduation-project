@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f6f7fa;
+}
+
+.customer-details-container h3 {
+    color: #40102a;
+    font-weight: 700;
+}
+
+.details-card {
+    background: #fff;
+    border: 1px solid #f5b800;
+    border-radius: 16px;
+    padding: 32px 34px;
+    height: 100%;
+    min-height: 465px;
+    color: #40102a;
+}
+
+.details-card h4 {
+    color: #40102a;
+    font-weight: 700;
+}
+
+.info-row {
+    margin-bottom: 28px;
+}
+
+.info-label {
+    font-size: 15px;
+}
+
+.info-value {
+    font-weight: 500;
+}
+
+.account-item {
+    margin-bottom: 28px;
+}
+
+.account-name{
+    font-size: 22px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.account-balance{
+    font-size: 20px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.activity-note {
+    color: #40102a;
+    font-size: 14px;
+}

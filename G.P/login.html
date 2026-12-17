@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <!-- Font awesome css -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- css -->
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    
+    <div class="container-fluid">
+        <div class="row">
+
+    <!-- start header home section -->
+            <div class="col-md-6 header">
+                <img src="img/Burgundy Gold RSW Bank Emblem.png" alt="RSW Bank Emblem">
+                <p class="text-white mt-5 mb-0 font-weight-bold">RSW / Bank</p>
+                <h1 class="text-white">A Clearer View.<br>A brighter financial<br>future.</h1>
+                <p class="mt-4 mb-5">Everyday banking. Thoughtfully connected.<br>Your accounts. Your ambitions. Your next chapter.</p>
+                <!-- <div class="number-view">
+                    <p>Total Available Balance</p>
+                    <p class="font-weight-bold mb-4">$24,580,50</p>
+                    <pre class="mb-5">Checking<span>..</span>4821      Savings<span>..</span>1096</pre>
+                </div> -->
+            </div>
+    <!-- end header home section -->
+
+
+    <!-- start login section -->
+        <div class="col-md-6 login-header-home">
+                <h1 class="font-weight-bold mb-3">Welcome Back</h1>
+                <p class="mb-5">Secure access to your financial world.</p>
+                <form id="loginForm" action="overview.html" class="login-form mb-5">
+                    <label for="email" class="font-weight-bold">Email address</label>
+                    <br>
+                    <input type="email" id="email" placeholder="Enter your email" class="mb-3" required>
+                    <br>
+                    <label for="password" class="font-weight-bold mt-4">Password</label>
+                    <br>
+                    <input type="password" id="password" placeholder="Enter your password" class="mb-3" required>
+                    <br>
+                    <button type="submit" class="mt-4">Log in</button>
+                </form>                
+        </div>
+    <!-- end login section -->
+
+        </div>
+    </div>
+
+
+
+    <!-- Font awesome js -->
+    <script src="js/all.min.js"></script>
+    <!-- jquery js -->
+    <script src="js/jquery.slim.min.js"></script>
+    <!-- popper js -->
+    <script src="js/popper.min.js"></script>
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.min.js"></script>
+
+
+<script>
+  document.getElementById("loginForm").addEventListener("submit", function () {
+    const email = document.getElementById("email").value.trim();
+    localStorage.setItem("userEmail", email);
+  });
+</script>
+
+
+</body>
+</html>

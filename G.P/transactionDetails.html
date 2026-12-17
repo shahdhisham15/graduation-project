@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction Details</title>
+    <!-- Font awesome css -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- css -->
+    <link rel="stylesheet" href="css/transactionDetails.css">
+</head>
+<body>
+    
+
+     <!-- start transaction section -->
+<div class="review-request-container container-fluid px-5">
+
+    <!-- transaction header -->
+    <div class="row">
+        <div class="col-md-12 mb-4 mt-4">
+            <h3>Review Flagged Transaction</h3>
+            <p class="text-secondary">TXN-90476 · Operational transaction review</p>
+        </div>
+    </div>
+
+    <div class="row mb-4">
+
+                <!-- transaction summary card -->
+        <div class="col-md-8 mb-3">
+            <div class="details-card">
+                <h4 class="mb-3">Wire transfer · $9,800.00</h4>
+                <p class="mb-4">Reason: value exceeds customer's normal transfer range.</p>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">Customer</div>
+                    <div class="col-8 info-value">Jamie Chen · NS-008423</div>
+                </div>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">From account</div>
+                    <div class="col-8 info-value">Checking •• 7802</div>
+                </div>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">Beneficiary</div>
+                    <div class="col-8 info-value">Westbridge Tuition Services</div>
+                </div>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">Transaction time</div>
+                    <div class="col-8 info-value">16 June 2025 · 09:05 AM</div>
+                </div>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">Current status</div>
+                    <div class="col-8 info-value">On hold · Awaiting manual verification</div>
+                </div>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">Next action</div>
+                    <div class="col-8 info-value">Confirm payment purpose with customer</div>
+                </div>
+
+
+                <!-- keep on hold button -->
+                <button type="button" onclick="window.location.href='transactions.html'" class="btn btn-transactions mt-4">Keep on hold</button>
+            </div>
+        </div>
+
+
+
+<!-- Font awesome js -->
+<script src="js/all.min.js"></script>
+<!-- jquery js -->
+<script src="js/jquery.slim.min.js"></script>
+<!-- popper js -->
+<script src="js/popper.min.js"></script>
+<!-- bootstrap js -->
+<script src="js/bootstrap.min.js"></script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roles & Permissions</title>
+    <!-- Font awesome css -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- css -->
+    <link rel="stylesheet" href="css/roles.css">
+</head>
+<body>
+    
+    <!-- start home section -->
+
+    <div class="container-fluid p-0">
+        <div class="row">
+
+            <!-- start sidebar -->
+            <div class="col-md-2">
+                <div class="sidebar">
+                    <div class="sidebar-header">
+                        <img src="img/Burgundy Gold RSW Bank Emblem.png" alt="RSW Bank Emblem">
+                    </div>
+                    <p class="mt-4">ADMINSTRATION</p>
+                    <p class="mt-3">WORKSPACE</p>
+                    <ul class="sidebar-menu mt-5 mb-5">
+                        <li><a href="overview.html" class="mx-auto"><i class="fas fa-home"></i>Overview</a></li>
+                        <li><a href="customers.html" class="mx-auto"><i class="fas fa-user"></i> Customers</a></li>
+                        <li><a href="requests.html" class="mx-auto"><i class="fa-regular fa-file-lines"></i> Requests management</a></li>
+                        <li><a href="transactions.html" class="mx-auto"><i class="fa-solid fa-left-right"></i> Transactions</a></li>
+                        <li><a href="roles.html" class="active mx-auto"><i class="fa-solid fa-unlock"></i> Roles & Permissions</a></li>
+                        <li><a href="notifications.html" class="mx-auto"><i class="fas fa-bell"></i> Notifications</a></li>
+                        <li><a href="activity.html" class="mx-auto"><i class="fas fa-sign-out-alt"></i> Activity Logs</a></li>
+                        <li><a href="reports.html" class="mx-auto"><i class="fas fa-chart-bar"></i> Reports & Analytics</a></li>
+                    </ul>
+                    <a class="logout mx-auto" href="login.html"><i class="fa-solid fa-arrow-left"></i>Logout</a>
+                </div>
+            </div>
+            <!-- end sidebar -->
+
+            <div class="col-md-10 p-0 main-content">
+
+                <!--start nav section -->
+                <div class="nav-section">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <p class="text-secondary mb-0 administration">Administration / Admin Overview</p>
+                        </div>
+                        <div class="col-md-4 d-flex flex-column align-items-end font-weight-bold">
+                            <p id="userEmail" class="mb-0 fw-bold"></p>
+                            <p id="userRole" class="mb-0 small text-secondary">System Administrator</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- end nav section -->
+
+                 <!-- start Roles section -->
+                <div class="roles-section-container">
+                    <div class="roles-section">
+                        <div class="row">
+                            <div class="col-md-12 mb-3">
+                                <h2>Roles & Permissions</h2>
+                                <p class="text-secondary">Least-privilege access for every banking workspace</p>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="roles-card">
+                                    <h5 class="operation-value">Customer</h5>
+                                    <p class="operation">Own accounts & Requests</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="roles-card">
+                                    <h5 class="operation-value">Admin</h5>
+                                    <p class="operation">Banking adminstration</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="roles-card">
+                                    <h5 class="operation-value">Manager</h5>
+                                    <p class="operation">Supervision & Authorization</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                  </div>
+                <!-- end Roles section -->
+
+                <!-- start request section -->
+                        <div class="row mt-2 py-3">
+                            <div class="col-md-11 mx-auto permission-section">
+                                <h5 class="mb-3">Permission Matrix</h5>
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            <th class="operation">Capability</th>
+                                            <th class="operation">Customer</th>
+                                            <th class="operation">Admin</th>
+                                            <th class="operation">Manager</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="permission-info">
+                                            <td class="text-secondary">View accounts</td>
+                                            <td class="text-secondary">Own only</td>
+                                            <td class="text-secondary">All customers</td>
+                                            <td class="text-secondary">Read only</td>
+                                        </tr>
+                                        <tr class="permission-info">
+                                            <td class="text-secondary">Submit requests</td>
+                                            <td class="text-secondary">Own only</td>
+                                            <td class="text-secondary">On behalf</td>
+                                            <td class="text-secondary">___</td>
+                                        </tr>
+                                        <tr class="permission-info">
+                                            <td class="text-secondary">Approve standard requests</td>
+                                            <td class="text-secondary">___</td>
+                                            <td class="text-secondary">Up to $10,000</td>
+                                            <td class="text-secondary">Yes</td>
+                                        </tr>
+                                        <tr class="permission-info">
+                                            <td class="text-secondary">Authorize high-value loans</td>
+                                            <td class="text-secondary">___</td>
+                                            <td class="text-secondary">Escalate only</td>
+                                            <td class="text-secondary">Yes</td>
+                                        </tr>
+                                        <tr class="permission-info">
+                                            <td class="text-secondary">Assign requests</td>
+                                            <td class="text-secondary">___</td>
+                                            <td class="text-secondary">Yes</td>
+                                            <td class="text-secondary">Yes</td>
+                                        </tr>
+                                        <tr class="permission-info">
+                                            <td class="text-secondary">Manage user permissions</td>
+                                            <td class="text-secondary">___</td>
+                                            <td class="text-secondary">Yes</td>
+                                            <td class="text-secondary">___</td>
+                                        </tr>
+                                        <tr class="permission-info">
+                                            <td class="text-secondary">Review audit logs</td>
+                                            <td class="text-secondary">___</td>
+                                            <td class="text-secondary">Yes</td>
+                                            <td class="text-secondary">Read only</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <!-- end request section -->
+
+
+            </div>
+
+            
+
+    </div>
+    </div>
+
+    <!-- end home section -->
+
+
+
+    <!-- Font awesome js -->
+    <script src="js/all.min.js"></script>
+    <!-- jquery js -->
+    <script src="js/jquery.slim.min.js"></script>
+    <!-- popper js -->
+    <script src="js/popper.min.js"></script>
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.min.js"></script>
+
+
+
+
+    <script>
+  const email = localStorage.getItem("userEmail");
+
+  if (!email) {
+    window.location.href = "login.html";
+  } else {
+    document.getElementById("userEmail").textContent = email.split("@")[0];
+  }
+</script>
+
+
+
+</body>
+</html>

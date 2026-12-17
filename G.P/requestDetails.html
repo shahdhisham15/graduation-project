@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Details</title>
+    <!-- Font awesome css -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- css -->
+    <link rel="stylesheet" href="css/requestDetails.css">
+</head>
+<body>
+    
+
+    <!-- start review request section -->
+<div class="review-request-container container-fluid px-5">
+
+    <!-- request header -->
+    <div class="row">
+        <div class="col-md-12 mb-4 mt-4">
+            <h3>Review request REQ-2048</h3>
+            <p class="text-secondary">Personal loan · Submitted 16 June 2025 at 10:35 AM</p>
+        </div>
+    </div>
+
+    <div class="row mb-4">
+
+        <!-- application summary card -->
+        <div class="col-md-8 mb-3">
+            <div class="details-card">
+                <h4 class="mb-4">Application summary</h4>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">Customer</div>
+                    <div class="col-8 info-value">Alex Morgan · NS-008421</div>
+                </div>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">Request</div>
+                    <div class="col-8 info-value">Personal loan · $25,000.00</div>
+                </div>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">Term</div>
+                    <div class="col-8 info-value">36 months</div>
+                </div>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">Purpose</div>
+                    <div class="col-8 info-value">Graduate studies &amp; equipment</div>
+                </div>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">Monthly income</div>
+                    <div class="col-8 info-value">$4,250.00</div>
+                </div>
+
+                <div class="row info-row">
+                    <div class="col-4 info-label">Document</div>
+                    <div class="col-8 info-value">income-statement.pdf · Verified</div>
+                </div>
+
+                <!-- authorization notice -->
+                <div class="auth-box mt-4">
+                    <h6>Manager authorization required</h6>
+                    <p>This loan exceeds the admin approval limit of $10,000.</p>
+                </div>
+
+                <!-- assign reviewer button -->
+                <button type="button" class="btn btn-transactions mt-4" data-toggle="modal" data-target="#assignReviewerModal">Assign reviewer</button>
+            </div>
+        </div>
+
+        <!-- right column -->
+        <div class="col-md-4 mb-3">
+
+            <!-- review checklist card -->
+            <div class="details-card checklist-card mb-4">
+                <h4 class="mb-4">Review checklist</h4>
+
+                <ul class="checklist">
+                    <li><i class="fa-solid fa-check"></i> Customer identity verified</li>
+                    <li><i class="fa-solid fa-check"></i> Income document checked</li>
+                    <li><i class="fa-solid fa-check"></i> Account standing confirmed</li>
+                    <li><i class="fa-solid fa-check"></i> Manager authorization needed</li>
+                </ul>
+            </div>
+
+            <!-- latest activity card -->
+            <div class="details-card activity-card">
+                <h4 class="mb-4">Latest activity</h4>
+
+                <div class="activity-item">
+                    <p class="activity-time">11:05 AM · Taylor Reed</p>
+                    <p class="activity-text">Recommended for managerial review.</p>
+                </div>
+
+                <div class="activity-item">
+                    <p class="activity-time">10:50 AM · Taylor Reed</p>
+                    <p class="activity-text">Supporting documents verified.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<!-- end review request section -->
+
+
+
+<!-- start assign reviewer modal -->
+<div class="modal fade" id="assignReviewerModal" tabindex="-1" role="dialog" aria-labelledby="assignReviewerTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+        <div class="modal-content assign-modal">
+
+            <h3 id="assignReviewerTitle">Assign a reviewer</h3>
+            <p class="assign-subtitle">REQ-2048 · Personal loan · Alex Morgan</p>
+
+            <!-- reviewer option -->
+            <label class="reviewer-option" for="reviewer1">
+                <div class="d-flex align-items-center">
+                    <input type="radio" name="reviewer" id="reviewer1" class="reviewer-radio" checked>
+                    <span class="reviewer-name">Jordan Lee · Branch manager</span>
+                </div>
+                <p class="reviewer-desc">Authorized for loans above $10,000</p>
+            </label>
+
+            <!-- buttons -->
+            <div class="assign-actions">
+                <button type="button" class="btn btn-transactions" data-dismiss="modal">Cancel</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- end assign reviewer modal -->
+
+
+
+    <!-- Font awesome js -->
+    <script src="js/all.min.js"></script>
+    <!-- jquery js -->
+    <script src="js/jquery.slim.min.js"></script>
+    <!-- popper js -->
+    <script src="js/popper.min.js"></script>
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.min.js"></script>
+
+
+
+</body>
+</html>

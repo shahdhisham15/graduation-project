@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* start header home section */
+.header{
+    background-color: #280008;
+    min-height: 100vh;
+    padding-top: 100px;
+}
+
+.header img{
+    width: 120px;
+    height: 50px;
+    margin-left: 10px;
+    margin-top:-80px;
+}
+
+.header > p:nth-of-type(1){
+    color: #fff;
+    font-size: 23px;
+    margin-left: 50px;
+}
+
+.header h1{
+    color: #fff;
+    line-height: 60px;
+    margin-left: 50px;
+}
+
+.header > p:nth-of-type(2){
+    color: #b89b4f;
+    font-size: 18px;
+    margin-left: 50px;
+}
+
+/* .number-view{
+    background-color: #401820;
+    width: 75%;
+    height: 220px;
+    margin-left: 50px;
+    border-radius: 20px;
+    margin-top: 80px;
+    margin-bottom: 130px;
+    padding-top: 30px;
+}
+.number-view > p:nth-of-type(1){
+    color: #b89b4f;
+    font-size: 19px;
+    margin-left: 30px;
+}
+.number-view > p:nth-of-type(2){
+    color: #fff;
+    font-size: 40px;
+    margin-left: 30px;
+}
+.number-view pre{
+    color: #b89b4f;
+    font-size: 19px;
+    margin-left: 30px;
+}
+.number-view span{
+    font-size: 25px;
+} */
+/* end header home section */
+
+/* start login section */
+.login-header-home{
+    min-height: 100vh;
+    padding-top: 100px;
+    padding-left: 130px;
+}
+
+.login-header-home h1{
+    color: #280008;
+    margin-top: 50px;
+}
+
+.login-header-home p{
+    color: #40102a;
+    font-size: 18px;
+    font-weight: 450;
+}
+
+.login-form label{
+    color: #40102a;
+    font-size: 18px;
+    font-weight: 450;
+}
+
+.login-form input{
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+    width: 80%;
+}
+
+.login-form button{
+    background-color: #b89b4f;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 0px;
+    width: 80%;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+@media (max-width: 720px) {
+    .login-header-home{
+        padding-left: 20px;
+    }
+    .login-form input, .login-form button{
+        width: 100%;
+    }
+}
+/* end login section */

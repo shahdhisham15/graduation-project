@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity Logs</title>
+    <!-- Font awesome css -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- css -->
+    <link rel="stylesheet" href="css/activity.css">
+</head>
+<body>
+    
+    <!-- start home section -->
+
+    <div class="container-fluid p-0">
+        <div class="row">
+
+            <!-- start sidebar -->
+            <div class="col-md-2">
+                <div class="sidebar">
+                    <div class="sidebar-header">
+                        <img src="img/Burgundy Gold RSW Bank Emblem.png" alt="RSW Bank Emblem">
+                    </div>
+                    <p class="mt-4">ADMINSTRATION</p>
+                    <p class="mt-3">WORKSPACE</p>
+                    <ul class="sidebar-menu mt-5 mb-5">
+                        <li><a href="overview.html" class="mx-auto"><i class="fas fa-home"></i>Overview</a></li>
+                        <li><a href="customers.html" class="mx-auto"><i class="fas fa-user"></i> Customers</a></li>
+                        <li><a href="requests.html" class="mx-auto"><i class="fa-regular fa-file-lines"></i> Requests management</a></li>
+                        <li><a href="transactions.html" class="mx-auto"><i class="fa-solid fa-left-right"></i> Transactions</a></li>
+                        <li><a href="roles.html" class="mx-auto"><i class="fa-solid fa-unlock"></i> Roles & Permissions</a></li>
+                        <li><a href="notifications.html" class="mx-auto"><i class="fas fa-bell"></i> Notifications</a></li>
+                        <li><a href="activity.html" class="active mx-auto"><i class="fas fa-sign-out-alt"></i> Activity Logs</a></li>
+                        <li><a href="reports.html" class="mx-auto"><i class="fas fa-chart-bar"></i> Reports & Analytics</a></li>
+                    </ul>
+                    <a class="logout mx-auto" href="login.html"><i class="fa-solid fa-arrow-left"></i>Logout</a>
+                </div>
+            </div>
+            <!-- end sidebar -->
+             
+            <div class="col-md-10 p-0 main-content">
+                <!--start nav section -->
+                <div class="nav-section">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <p class="text-secondary mb-0 administration">Administration / Admin Overview</p>
+                        </div>
+                        <div class="col-md-4 d-flex flex-column align-items-end font-weight-bold">
+                            <p id="userEmail" class="mb-0 fw-bold"></p>
+                            <p id="userRole" class="mb-0 small text-secondary">System Administrator</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- end nav section -->
+
+
+                <!-- start activity section -->
+<div class="request-section-container">
+    <div class="request-section">
+        <div class="row">
+            <div class="col-md-12 mb-1">
+                <h2>System Activity Logs</h2>
+                <p class="text-secondary">An accountable record of banking actions and decisions.</p>
+            </div>
+        </div>
+    </div>
+</div>
+<!--end activity section -->
+
+
+<!-- start activity search -->
+<div class="row align-items-end mb-4 search">
+
+    <!-- Search -->
+    <div class="col-md-5 mb-3">
+        <label>Search</label>
+        <input type="text" id="searchInput" class="form-control custom-input" placeholder="Search event ID, actor or action">
+    </div>
+
+    <!-- Status -->
+    <div class="col-md-2 mb-3">
+        <select id="statusFilter" class="form-control custom-input">
+            <option value="all">Status: All</option>
+            <option value="completed">Completed</option>
+            <option value="delivered">Delivered</option>
+        </select>
+    </div>
+
+    <!-- Date -->
+    <div class="col-md-2 mb-3">
+        <select id="dateFilter" class="form-control custom-input">
+            <option value="30">Last 30 days</option>
+            <option value="7">Last 7 days</option>
+            <option value="365">Last Year</option>
+            <option value="all">All Time</option>
+        </select>
+    </div>
+
+    <!-- Sort -->
+    <div class="col-md-3 mb-3">
+        <select id="sortFilter" class="form-control custom-input">
+            <option value="newest">↓ Newest first</option>
+            <option value="oldest">↑ Oldest first</option>
+        </select>
+    </div>
+
+</div>
+<!-- end activity search -->
+
+
+<!-- start activity log section -->
+<div class="row mt-4 mb-4 py-3">
+<div class="col-md-11 mx-auto incoming-request-section">
+
+<h5 class="mb-3">Activity Log</h5>
+<table class="table">
+    <thead>
+        <tr>
+            <th class="operation">Timestamp</th>
+            <th class="operation">Actor</th>
+            <th class="operation">Action</th>
+            <th class="operation">Resource</th>
+            <th class="operation">Outcome</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr class="request-info">
+            <td class="text-secondary">16 Jun · 11:20:04</td>
+            <td class="text-secondary">Jordan Lee</td>
+            <td class="text-secondary">Opened loan review</td>
+            <td class="text-secondary">REQ-2048</td>
+            <td>
+                <span class="badge badge-success">Completed</span>
+            </td>
+        </tr>
+
+        <tr class="request-info">
+            <td class="text-secondary">16 Jun · 11:05:18</td>
+            <td class="text-secondary">Taylor Reed</td>
+            <td class="text-secondary">Escalated request</td>
+            <td class="text-secondary">REQ-2048</td>
+            <td>
+                <span class="badge badge-success">Completed</span>
+            </td>
+        </tr>
+
+        <tr class="request-info">
+            <td class="text-secondary">16 Jun · 10:50:42</td>
+            <td class="text-secondary">Taylor Reed</td>
+            <td class="text-secondary">Verified document</td>
+            <td class="text-secondary">REQ-2048</td>
+            <td>
+                <span class="badge badge-success">Completed</span>
+            </td>
+        </tr>
+
+        <tr class="request-info">
+            <td class="text-secondary">16 Jun · 10:42:09</td>
+            <td class="text-secondary">Alex Morgan</td>
+            <td class="text-secondary">Created transfer</td>
+            <td class="text-secondary">TXN-90483</td>
+            <td>
+                <span class="badge badge-success">Completed</span>
+            </td>
+        </tr>
+
+        <tr class="request-info">
+            <td class="text-secondary">16 Jun · 10:35:11</td>
+            <td class="text-secondary">Alex Morgan</td>
+            <td class="text-secondary">Submitted request</td>
+            <td class="text-secondary">REQ-2048</td>
+            <td>
+                <span class="badge badge-success">Completed</span>
+            </td>
+        </tr>
+
+        <tr class="request-info">
+            <td class="text-secondary">16 Jun · 10:02:30</td>
+            <td class="text-secondary">Sam Rivera</td>
+            <td class="text-secondary">Updated role policy</td>
+            <td class="text-secondary">POL-0012</td>
+            <td>
+                <span class="badge badge-success">Completed</span>
+            </td>
+        </tr>
+
+        <tr class="request-info">
+            <td class="text-secondary">16 Jun · 09:46:50</td>
+            <td class="text-secondary">Casey Park</td>
+            <td class="text-secondary">Approved card request</td>
+            <td class="text-secondary">REQ-2041</td>
+            <td>
+                <span class="badge badge-success">Completed</span>
+            </td>
+        </tr>
+
+        <tr class="request-info">
+            <td class="text-secondary">16 Jun · 09:30:12</td>
+            <td class="text-secondary">System</td>
+            <td class="text-secondary">Dispatched notification</td>
+            <td class="text-secondary">NTF-0582</td>
+            <td>
+                <span class="badge badge-warning">Delivered</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<p class="operation mt-3">Showing 1–8 of 248 results</p>
+
+</div>
+</div>
+<!-- end activity log section -->
+
+
+
+            </div>
+
+
+    </div>
+    </div>
+
+    <!-- end home section -->
+
+
+
+    <!-- Font awesome js -->
+    <script src="js/all.min.js"></script>
+    <!-- jquery js -->
+    <script src="js/jquery.slim.min.js"></script>
+    <!-- popper js -->
+    <script src="js/popper.min.js"></script>
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.min.js"></script>
+
+
+
+    <script>
+  const email = localStorage.getItem("userEmail");
+
+  if (!email) {
+    window.location.href = "login.html";
+  } else {
+    document.getElementById("userEmail").textContent = email.split("@")[0];
+  }
+</script>
+
+
+</body>
+</html>
